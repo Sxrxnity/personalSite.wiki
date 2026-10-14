@@ -6,9 +6,7 @@ Personal website, built with [Astro](https://astro.build) and deployed on [Verce
 |-----|-------|--------|--------------|
 | Home | `/` | `src/pages/index.astro` | A greeting that cycles through languages, plus a small animated neural network |
 | Interests | `/interests/` | `src/pages/interests/index.astro` | Reading, Tetris (live TETR.IO standings), Poker, Piano, Quotes |
-| Articles | `/academics/` | `src/pages/academics/` | Long-form writing; also `courses.astro` and `research.astro` |
-| Media | `/media/` | `src/pages/media.astro` | TV shows, channels and more, with covers |
-| Music | `/music/` | `src/pages/music.astro` | Music picks (same grid as Media) |
+| Articles | `/academics/` | `src/pages/academics/` | Long-form writing |
 | Contact Me | `/contact/` | `src/pages/contact.astro` | Social links |
 
 The tabs are defined in `src/layouts/Layout.astro`, which every page uses.
