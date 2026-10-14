@@ -1,4 +1,4 @@
-Danny's personal website, built with [Astro](https://astro.build) and deployed on [Vercel](https://vercel.com).
+Personal website, built with [Astro](https://astro.build) and deployed on [Vercel](https://vercel.com).
 
 ## Pages
 
